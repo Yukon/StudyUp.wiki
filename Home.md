@@ -7,3 +7,7 @@
 
 ## Resources
 [Little ASP.Net Core Book](https://nbarbettini.gitbooks.io/little-asp-net-core-book/content/)
+
+[Bootstrap 4](https://getbootstrap.com)
+
+[Canvas API](https://canvas.instructure.com/doc/api/)
