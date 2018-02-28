@@ -1,5 +1,8 @@
 # Welcome to the StudyUp wiki!
 
+## Creating database
+Inside of the project folder (where StudyUp.csproj is) run `dotnet ef database update`. This will create the database studyup.db file.
+
 ## Tools
 [Visual Studio Code](https://code.visualstudio.com)
 
